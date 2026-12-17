@@ -66,4 +66,3 @@ jobs:
         with:
           name: my-launcher-apk
           path: app/build/outputs/apk/debug/*.apk
-+
